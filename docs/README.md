@@ -4,7 +4,7 @@ Boenken (VCL) is one of [Richèl Bilderbeek's games](https://richelbilderbeek.gi
 
 The game Boenken, using the C++ VCL library.
 
-This game has been superseded by [Boenken](https://richelbilderbeek.github.io/boenken/).
+This game has been superseded by [Boenken](https://richelbilderbeek.github.io/Boenken/).
 
 ## Screenshots
 
